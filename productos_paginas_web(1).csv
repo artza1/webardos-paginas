@@ -1,0 +1,13 @@
+﻿id_producto,producto,valor_venta,valor_compra,margen
+1,Landing Page Básica,250000,70000,72.0
+2,Landing Page Premium,450000,115000,74.44
+3,Página Web Empresarial,700000,180000,74.29
+4,Portafolio Profesional,500000,95000,81.0
+5,Tienda Online Básica,1000000,300000,70.0
+6,Tienda Online Premium,1500000,410000,72.67
+7,Página para Restaurante,600000,125000,79.17
+8,Página para Hotel,900000,235000,73.89
+9,Blog Profesional,750000,165000,78.0
+10,Página para Gimnasio,650000,145000,77.69
+11,Sistema Web Personalizado,2000000,650000,67.5
+12,Web Premium a Medida,3500000,950000,72.86

@@ -1,0 +1,110 @@
+[
+  {
+    "id_producto": 1,
+    "producto": "Landing Page Básica",
+    "valor_venta": 250000,
+    "valor_compra": 70000,
+    "stock_inicial": 8,
+    "unidades_vendidas_agosto": 18,
+    "stock_actual": 8
+  },
+  {
+    "id_producto": 2,
+    "producto": "Landing Page Premium",
+    "valor_venta": 450000,
+    "valor_compra": 115000,
+    "stock_inicial": 3,
+    "unidades_vendidas_agosto": 24,
+    "stock_actual": 3
+  },
+  {
+    "id_producto": 3,
+    "producto": "Página Web Empresarial",
+    "valor_venta": 700000,
+    "valor_compra": 180000,
+    "stock_inicial": 6,
+    "unidades_vendidas_agosto": 10,
+    "stock_actual": 6
+  },
+  {
+    "id_producto": 4,
+    "producto": "Portafolio Profesional",
+    "valor_venta": 500000,
+    "valor_compra": 95000,
+    "stock_inicial": 4,
+    "unidades_vendidas_agosto": 14,
+    "stock_actual": 4
+  },
+  {
+    "id_producto": 5,
+    "producto": "Tienda Online Básica",
+    "valor_venta": 1000000,
+    "valor_compra": 300000,
+    "stock_inicial": 5,
+    "unidades_vendidas_agosto": 9,
+    "stock_actual": 5
+  },
+  {
+    "id_producto": 6,
+    "producto": "Tienda Online Premium",
+    "valor_venta": 1500000,
+    "valor_compra": 410000,
+    "stock_inicial": 2,
+    "unidades_vendidas_agosto": 6,
+    "stock_actual": 2
+  },
+  {
+    "id_producto": 7,
+    "producto": "Página para Restaurante",
+    "valor_venta": 600000,
+    "valor_compra": 125000,
+    "stock_inicial": 3,
+    "unidades_vendidas_agosto": 16,
+    "stock_actual": 3
+  },
+  {
+    "id_producto": 8,
+    "producto": "Página para Hotel",
+    "valor_venta": 900000,
+    "valor_compra": 235000,
+    "stock_inicial": 7,
+    "unidades_vendidas_agosto": 10,
+    "stock_actual": 7
+  },
+  {
+    "id_producto": 9,
+    "producto": "Blog Profesional",
+    "valor_venta": 750000,
+    "valor_compra": 165000,
+    "stock_inicial": 4,
+    "unidades_vendidas_agosto": 6,
+    "stock_actual": 4
+  },
+  {
+    "id_producto": 10,
+    "producto": "Página para Gimnasio",
+    "valor_venta": 650000,
+    "valor_compra": 145000,
+    "stock_inicial": 6,
+    "unidades_vendidas_agosto": 6,
+    "stock_actual": 6
+  },
+  {
+    "id_producto": 11,
+    "producto": "Sistema Web Personalizado",
+    "valor_venta": 2000000,
+    "valor_compra": 650000,
+    "stock_inicial": 2,
+    "unidades_vendidas_agosto": 8,
+    "stock_actual": 2
+  },
+  {
+    "id_producto": 12,
+    "producto": "Web Premium a Medida",
+    "valor_venta": 3500000,
+    "valor_compra": 950000,
+    "stock_inicial": 1,
+    "unidades_vendidas_agosto": 4,
+    "stock_actual": 1
+  }
+]

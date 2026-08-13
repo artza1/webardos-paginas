@@ -1,0 +1,53 @@
+﻿RESUMEN GENERAL
+ventas_totales,unidades,ticket_promedio,utilidad_total,margen_total,numero_de_ventas
+104300000,131,1043000.0,76780000,73.61,100
+
+UTILIDAD Y MARGEN POR PRODUCTO
+id_producto,producto,ventas_totales,unidades,ticket_promedio,utilidad,margen
+11,Sistema Web Personalizado,16000000,8,2000000.0,10800000,67.5
+12,Web Premium a Medida,14000000,4,3500000.0,10200000,72.86
+2,Landing Page Premium,10800000,24,450000.0,8040000,74.44
+7,Página para Restaurante,9600000,16,600000.0,7600000,79.17
+8,Página para Hotel,9000000,10,900000.0,6650000,73.89
+6,Tienda Online Premium,9000000,6,1500000.0,6540000,72.67
+5,Tienda Online Básica,9000000,9,1000000.0,6300000,70.0
+3,Página Web Empresarial,7000000,10,700000.0,5200000,74.29
+4,Portafolio Profesional,7000000,14,500000.0,5670000,81.0
+1,Landing Page Básica,4500000,18,250000.0,3240000,72.0
+9,Blog Profesional,4500000,6,750000.0,3510000,78.0
+10,Página para Gimnasio,3900000,6,650000.0,3030000,77.69
+
+HALLAZGOS
+tipo,numero,texto
+Hallazgo,1,"Sistema Web Personalizado lidera en facturación con $16,000,000 COP."
+Hallazgo,2,"Landing Page Premium es el producto con mayor volumen, con 24 unidades vendidas."
+Hallazgo,3,"Sistema Web Personalizado genera la mayor utilidad absoluta, con $10,800,000 COP."
+Hallazgo,4,"Web Premium a Medida presenta el menor volumen, con 4 unidades."
+Hallazgo,5,"El margen global del período es de 73.61%, sobre $104,300,000 COP de ventas."
+
+INSIGHTS
+tipo,numero,texto
+Insight,1,Los 3 productos con mayor volumen concentran 58 de 131 unidades (44.3%).
+Insight,2,El producto de mayor margen es Portafolio Profesional con 81.00%.
+Insight,3,"El ticket promedio por venta es de $1,043,000 COP, lo que muestra el valor medio de cada operación."
+
+RECOMENDACIONES
+tipo,numero,texto
+Recomendación,1,Priorizar promoción y visibilidad de Landing Page Premium y otros productos de alta demanda.
+Recomendación,2,"Crear paquetes o ventas cruzadas para elevar el ticket promedio de $1,043,000 COP."
+Recomendación,3,"Revisar la estrategia comercial de Web Premium a Medida mediante promociones, demostraciones o mejoras de oferta."
+
+PROYECCION SIMPLE DE DEMANDA - PROXIMA SEMANA
+id_producto,producto,demanda_proyectada_proxima_semana
+2,Landing Page Premium,5.4
+1,Landing Page Básica,4.1
+7,Página para Restaurante,3.6
+4,Portafolio Profesional,3.2
+8,Página para Hotel,2.3
+3,Página Web Empresarial,2.3
+5,Tienda Online Básica,2.0
+11,Sistema Web Personalizado,1.8
+9,Blog Profesional,1.4
+6,Tienda Online Premium,1.4
+10,Página para Gimnasio,1.4
+12,Web Premium a Medida,0.9
